@@ -7,7 +7,7 @@ Personal developer portfolio for **Karan Rajesh Lamoria**, built with **Next.js 
 > **Note (Windows PowerShell):** If PowerShell execution policy blocks `npm.ps1`, run `npm.cmd` and `npx.cmd`.
 
 - `npm.cmd run dev` — Start local development server (`basePath` is `""` in development).
-- `npm.cmd run build` — Build static export into `out/` (uses `NEXT_PUBLIC_BASE_PATH` or `/karan-portfolio` in production).
+- `npm.cmd run build` — Build static export into `out/` (uses `NEXT_PUBLIC_BASE_PATH` or `/Portfolio` in production).
 - `npm.cmd run lint` — Run ESLint checks.
 
 ## Architecture & Directory Structure

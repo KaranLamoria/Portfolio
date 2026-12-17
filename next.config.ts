@@ -5,7 +5,7 @@ const resolvedBasePath =
   process.env.NEXT_PUBLIC_BASE_PATH !== undefined
     ? process.env.NEXT_PUBLIC_BASE_PATH
     : isProd
-      ? "/karan-portfolio"
+      ? "/Portfolio"
       : "";
 
 const nextConfig: NextConfig = {

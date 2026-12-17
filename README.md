@@ -28,7 +28,7 @@ npm run build
 
 This generates the static site inside the `out/` directory.
 
-By default, production builds use `/karan-portfolio` as `basePath` for GitHub Pages project hosting (`https://karanlamoria.github.io/karan-portfolio/`). To build for a user/organization root site (`KaranLamoria.github.io`), set `NEXT_PUBLIC_BASE_PATH=""` before building.
+By default, production builds use `/Portfolio` as `basePath` for GitHub Pages project hosting (`https://karanlamoria.github.io/Portfolio/`). To build for a user/organization root site (`KaranLamoria.github.io`), set `NEXT_PUBLIC_BASE_PATH=""` before building.
 
 ## Project Structure
 
